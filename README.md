@@ -1,6 +1,6 @@
 # swe.notnick.io
 
-Flashcards for **COMP6003 Software Engineering Practice**, written from the slides of the first 15 lectures (the Kubernetes lecture is left out). The design follows [notnick.io](https://notnick.io).
+Flashcards for **COMP6003 Software Engineering Practice**, written from the slides of the first 13 lectures (the Kubernetes lecture is left out). The design follows [notnick.io](https://notnick.io).
 
 ## Getting started
 

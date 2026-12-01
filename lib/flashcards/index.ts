@@ -4,7 +4,7 @@ import { buildSystems, apis, cicd } from "./week-2";
 import { testing, tdd } from "./week-3-testing";
 import { designPrinciples } from "./week-3-design";
 import { advancedGit, idesDebugging, architecturalPatterns } from "./week-4";
-import { frameworks, iac, webTechnologies } from "./week-5-6";
+import { frameworks } from "./week-5";
 
 // The order the lectures were given in. The Kubernetes lecture (week 5) is
 // left out on purpose.
@@ -22,8 +22,6 @@ export const LECTURES: Lecture[] = [
   idesDebugging,
   architecturalPatterns,
   frameworks,
-  iac,
-  webTechnologies,
 ];
 
 export const ALL_CARDS: StudyCard[] = LECTURES.flatMap((lecture, index) =>
