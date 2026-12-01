@@ -3,7 +3,7 @@ import { introduction, containers, docker } from "./week-1";
 import { buildSystems, apis, cicd } from "./week-2";
 import { testing, tdd } from "./week-3-testing";
 import { designPrinciples } from "./week-3-design";
-import { advancedGit, idesDebugging, architecturalPatterns } from "./week-4";
+import { advancedGit, architecturalPatterns } from "./week-4";
 import { frameworks } from "./week-5";
 
 // The order the lectures were given in. The Kubernetes lecture (week 5) is
@@ -19,7 +19,6 @@ export const LECTURES: Lecture[] = [
   tdd,
   designPrinciples,
   advancedGit,
-  idesDebugging,
   architecturalPatterns,
   frameworks,
 ];
