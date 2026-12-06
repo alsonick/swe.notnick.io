@@ -440,8 +440,8 @@ export const Study = (props: Props) => {
           onClick={resetDeck}
           disabled={knownInDeck === 0}
           className={`ml-auto inline-flex h-9 items-center gap-2 rounded-lg px-2 text-sm font-semibold
-          text-gray-500 dark:text-gray-400 duration-300 md:hover:text-red-500 disabled:opacity-40
-          disabled:hover:text-gray-500 ${FOCUS_RING}`}
+          text-gray-500 dark:text-gray-400 duration-300 md:enabled:hover:text-red-500 disabled:opacity-40
+          ${FOCUS_RING}`}
         >
           <FiRotateCcw /> Reset progress
         </button>

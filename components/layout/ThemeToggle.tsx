@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { FiMoon, FiSun } from "react-icons/fi";
-import { FOCUS_RING } from "../../lib/styles";
+import { NAV_ICON_BUTTON } from "../../lib/styles";
 
 type Theme = "light" | "dark";
 
@@ -59,9 +59,7 @@ export const ThemeToggle = () => {
       onClick={toggle}
       aria-label={label}
       title={`${label} (Ctrl+T)`}
-      className={`flex items-center justify-center bg-gray-100 text-black h-9 w-9 duration-300
-      md:hover:bg-gray-200 dark:bg-gray-800 md:dark:hover:bg-gray-900 dark:text-white rounded-lg
-      border border-gray-300 dark:border-gray-700 ${FOCUS_RING}`}
+      className={NAV_ICON_BUTTON}
     >
       {theme === "light" ? (
         <FiMoon aria-hidden className="text-base duration-150 md:hover:scale-110" />

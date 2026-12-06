@@ -5,6 +5,12 @@
 export interface Card {
   front: string;
   back: string;
+  /**
+   * Three wrong answers for multiple choice. Each should answer this
+   * question plausibly, and match `back` in length and shape so the right
+   * answer doesn't stand out.
+   */
+  wrong: [string, string, string];
 }
 
 export interface Lecture {
