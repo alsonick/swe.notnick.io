@@ -7,7 +7,6 @@ import { useKnownCards, useStudyPrefs } from "../../lib/progress";
 import { Study } from "../../components/flashcards/Study";
 import { Layout } from "../../components/layout/Layout";
 import { BORDER, FOCUS_RING } from "../../lib/styles";
-import { MODULE } from "../../lib/constants";
 
 // Next.js
 import type { NextPage } from "next";
@@ -33,8 +32,10 @@ const Flashcards: NextPage = () => {
 
   const cards = useMemo(
     () =>
-      lecture ? ALL_CARDS.filter((c) => c.lectureSlug === lecture.slug) : ALL_CARDS,
-    [lecture]
+      lecture
+        ? ALL_CARDS.filter((c) => c.lectureSlug === lecture.slug)
+        : ALL_CARDS,
+    [lecture],
   );
 
   const select = useCallback(
@@ -42,27 +43,24 @@ const Flashcards: NextPage = () => {
       router.replace(
         { pathname: router.pathname, query: slug ? { lecture: slug } : {} },
         undefined,
-        { shallow: true, scroll: false }
+        { shallow: true, scroll: false },
       );
       window.scrollTo({ top: 0, behavior: "smooth" });
     },
-    [router]
+    [router],
   );
 
   return (
     <Layout>
       <header className="mb-8 flex flex-col gap-3">
         <Heading as="h1">Flashcards</Heading>
-        <Text>
-          {ALL_CARDS.length} cards from the first {LECTURES.length} lectures of{" "}
-          {MODULE}. Pick the right answer from the options, or switch off
-          multiple choice to flip the cards instead.
-        </Text>
       </header>
 
       <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
-          <Tag>{lecture ? `Lecture ${lectureNumber(lecture.slug)}` : "All"}</Tag>
+          <Tag>
+            {lecture ? `Lecture ${lectureNumber(lecture.slug)}` : "All"}
+          </Tag>
           <h2 className="truncate text-lg font-bold text-black dark:text-white">
             {lecture ? lecture.title : "All lectures"}
           </h2>
@@ -102,9 +100,7 @@ const Flashcards: NextPage = () => {
         <Heading as="h2" className="mb-2 !text-2xl sm:!text-3xl">
           <span id={`${DECK_LIST_ID}-heading`}>Lectures</span>
         </Heading>
-        <Text className="mb-6">
-          Pick a lecture to study just its cards.
-        </Text>
+        <Text className="mb-6">Pick a lecture to study just its cards.</Text>
         <LectureList
           selected={lecture?.slug ?? null}
           known={known}
