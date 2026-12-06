@@ -25,11 +25,11 @@ export const introduction: Lecture = {
       ],
     },
     {
-      front: "How does the Agile Manifesto treat the items on the right (processes, documentation, contracts, plans)?",
-      back: "They still have value, but the items on the left are valued more.",
+      front: "The Agile Manifesto values individuals over processes, working software over documentation, and so on. How does it treat the second item in each pair (processes, documentation, contracts, plans)?",
+      back: "They still have value, but the first item in each pair is valued more.",
       wrong: [
         "They have no value and should be dropped from Agile projects.",
-        "They're valued equally with the items on the left.",
+        "They're valued equally with the first item in each pair.",
         "They're valued more, but only once the product has shipped.",
       ],
     },
