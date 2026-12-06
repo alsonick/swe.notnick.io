@@ -70,42 +70,6 @@ export const introduction: Lecture = {
       ],
     },
     {
-      front: "At Spotify, what is a **Squad**?",
-      back: "A team of 6–12 people working on one feature area, free to use any methodology.",
-      wrong: [
-        "A group of 40–150 people working on the same product area, led by a Squad Lead.",
-        "A team of 6–12 people with the same expertise, spread across different tribes.",
-        "A team of 6–12 people working on one feature area, who must all follow Scrum.",
-      ],
-    },
-    {
-      front: "At Spotify, what is a **Tribe**?",
-      back: "A group of 40–150 people working on the same area of the product, coordinated by a Tribe Lead.",
-      wrong: [
-        "A team of 6–12 people working on one feature area, coordinated by a Product Owner.",
-        "People with the same expertise from across the company, coordinated by a Chapter Lead.",
-        "A group of 500+ people across several product areas, coordinated by an Alliance Lead.",
-      ],
-    },
-    {
-      front: "At Spotify, what is the difference between a **Chapter** and a **Guild**?",
-      back: "A Chapter is people with the same expertise. A Guild is anyone who wants to share knowledge about a topic.",
-      wrong: [
-        "A Guild is people with the same expertise. A Chapter is anyone who wants to share knowledge about a topic.",
-        "A Chapter is a group of squads in one area. A Guild is a group of tribes working together.",
-        "A Chapter is a team working on one feature. A Guild is the leads who coordinate several teams.",
-      ],
-    },
-    {
-      front: "At Spotify, what is a **Trio** and an **Alliance**?",
-      back: "A Trio is a Tribe Lead, Product Lead and Design Lead together. An Alliance is a group of tribes.",
-      wrong: [
-        "A Trio is three squads working on one feature. An Alliance is a group of chapters.",
-        "A Trio is a Tribe Lead, Product Lead and Design Lead together. An Alliance is a group of guilds.",
-        "A Trio is a developer, tester and designer pairing up. An Alliance is a deal with another company.",
-      ],
-    },
-    {
       front: "What is the template for a user story?",
       back: "As a [role], I want [feature], so that I [can do something].",
       wrong: [
