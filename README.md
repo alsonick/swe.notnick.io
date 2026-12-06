@@ -1,6 +1,4 @@
-# swe.notnick.io
-
-Flashcards for **COMP6003 Software Engineering Practice**, written from the slides of the first 12 lectures (the Kubernetes lecture is left out). The design follows [notnick.io](https://notnick.io).
+# Software Engineering Practice Flashcards
 
 ## Getting started
 
@@ -11,17 +9,13 @@ yarn install
 yarn dev
 ```
 
-Open [http://localhost:3000/flashcards](http://localhost:3000/flashcards).
-
 ## Feedback
 
-The speech-bubble button in the nav opens a feedback form. Messages go to `/api/feedback`, which posts them to a Discord webhook. Put the webhook URL in `.env` (copy `.env.example`), and set `DISCORD_WEBHOOK_URL` on the host too:
+The speech-bubble button in the nav opens a feedback form. Messages go to `/api/feedback`, which posts them to a Discord webhook. Put the webhook URL in `.env` (copy `.env.example`), and set `DISCORD_WEBHOOK_URL`.
 
 ```bash
 DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/…
 ```
-
-The URL only lives on the server, since anyone who has it can post to the channel.
 
 ## Adding or editing cards
 
@@ -33,6 +27,6 @@ Progress ("Got it" / "Still learning") is stored in the browser's localStorage u
 
 ## Stack
 
-- [Next.js](https://nextjs.org/) (pages router)
 - [TypeScript](https://www.typescriptlang.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
+- [TailwindCSS](https://tailwindcss.com/)
+- [Next.js](https://nextjs.org/)
