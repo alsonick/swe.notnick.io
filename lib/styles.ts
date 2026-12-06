@@ -23,4 +23,9 @@ export const SQUARE_BUTTON = `flex h-10 w-10 shrink-0 items-center justify-cente
 
 export const ICON = "text-xl ml-2 md:group-hover:scale-110 transition-transform duration-200 ease-out";
 
+/** The square icon buttons in the nav: theme toggle and feedback. */
+export const NAV_ICON_BUTTON = `flex h-9 w-9 items-center justify-center rounded-lg border border-gray-300
+  dark:border-gray-700 bg-gray-100 dark:bg-gray-800 text-black dark:text-white duration-300
+  md:hover:bg-gray-200 md:dark:hover:bg-gray-900 ${FOCUS_RING}`;
+
 export const BORDER = "border-teal-100 dark:border-teal-900";

@@ -1,4 +1,5 @@
 import { FOCUS_RING } from "../../lib/styles";
+import { Feedback } from "./Feedback";
 import { ThemeToggle } from "./ThemeToggle";
 
 // Next.js
@@ -53,7 +54,10 @@ export const Nav = () => {
           );
         })}
       </div>
-      <ThemeToggle />
+      <div className="flex items-center gap-2">
+        <Feedback />
+        <ThemeToggle />
+      </div>
     </nav>
   );
 };
